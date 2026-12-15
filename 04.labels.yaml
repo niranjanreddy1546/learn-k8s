@@ -1,0 +1,14 @@
+apiVerion: v1
+kind: Pod
+metadata:
+  name: labels-demo
+  labels:
+    project: roboshop
+    environment: development
+    tire: frontend 
+spec: 
+  containers:
+    - name: nginx-labels-demo
+      image: nginx:1.21.6
+      ports:
+        - containerPort: 80
