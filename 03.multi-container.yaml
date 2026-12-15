@@ -1,11 +1,11 @@
 apiVersion: v1
 kind: Pod
 metadata:
-  name: nginx
+  name: nginx-multi-1of2
   namespace: roboshop
 spec:
   containers:
-    - name: nginx-multi-1of2
+    - name: nginx-c-1
       image: nginx:1.21.6
       ports:
         - containerPort: 80
